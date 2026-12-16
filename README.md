@@ -13,17 +13,14 @@ Final Year Computer Science student passionate about software development, AI, a
 
 ### Frontend
 - HTML5
-- CSS3
-- Tailwind CSS
-- Bootstrap
+- CSS3/Tailwind CSS
 - JavaScript
-- React/Shadcn
-- Nextjs
+- React/Nextjs
 
 ### Backend
 - Supabase
 - Nodejs/Express
-- FastAPI
+- FastAPI 
 
 ### Databases
 - PostgreSQL
@@ -31,13 +28,12 @@ Final Year Computer Science student passionate about software development, AI, a
 - MongoDB
 
 ### Tools & Platforms
-- Git
-- GitHub
+- Git & GitHub
 - Vercel
 - Render
 - VS Code
-- OpenCode
 - Zoho email hosting
+- Payments integrations
 
 ## Connect With Me
 
